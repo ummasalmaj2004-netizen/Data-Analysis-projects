@@ -1,0 +1,57 @@
+# Daikibo Factory Downtime Analysis
+
+## Project Overview
+
+This project analyses manufacturing telemetry data from four Daikibo factories using Tableau Cloud. The objective is to identify which factory experienced the highest machine downtime and determine which machine types contributed most to downtime.
+
+## Tools and Technologies
+- Tableau Cloud
+- Data Visualization
+- Data Analysis
+- Calculated Fields
+- Interactive Dashboards
+
+## Dataset
+The project uses one month of manufacturing telemetry data collected in May 2021 from four factories:
+
+- Daikibo Factory Meiyo – Tokyo, Japan
+- Daikibo Factory Seiko – Osaka, Japan
+- Daikibo Berlin – Berlin, Germany
+- Daikibo Shenzhen – Shenzhen, China
+
+The data contains machine status messages recorded at 10-minute intervals.
+
+## Methodology
+
+1. Prepared the telemetry data for Tableau Cloud.
+2. Created a calculated field named `Unhealthy`.
+3. Assigned a value of 10 minutes to each unhealthy machine status and 0 to healthy status.
+4. Created a downtime analysis by factory.
+5. Created a downtime analysis by device type.
+6. Combined both visualizations into an interactive dashboard.
+7. Configured factory selection to filter the device-type chart.
+
+## Key Findings
+
+- Daikibo Factory Seiko recorded the highest estimated downtime at 480 minutes.
+- LaserWelder was the machine type responsible for the highest downtime in that factory, also recording 480 minutes.
+- Total estimated downtime across all four factories was 1,030 minutes.
+
+## Dashboard
+
+The interactive dashboard provides an overview of downtime across factories and machine types, allowing users to select a factory and investigate its machine-level downtime.
+
+## Skills Demonstrated
+
+- Data preparation
+- Data analysis
+- Tableau dashboard development
+- Data visualization
+- Calculated fields
+- Interactive filtering
+- Analytical reporting
+
+## Acknowledgement
+
+This project was completed as part of a Forage job simulation exercise.
+
