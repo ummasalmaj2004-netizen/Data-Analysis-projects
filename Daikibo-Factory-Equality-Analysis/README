@@ -1,0 +1,24 @@
+# Daikibo Factory Equality Analysis
+
+## Project Overview
+This project involved analysing employee compensation equality across different factories and job roles using Microsoft Excel.
+
+## Tasks Performed
+- Examined employee compensation equality scores.
+- Created an additional column called Equality Class.
+- Classified equality scores into Fair, Unfair and Highly Discriminative categories.
+- Used Excel IF formulas to automate classification.
+
+## Tools Used
+- Microsoft Excel
+- IF Functions
+- Data Classification
+
+## Key Skills
+- Data Analysis
+- Spreadsheet Management
+- Data Cleaning and Classification
+- Analytical Thinking
+
+## Project Type
+Forage Job Simulation
